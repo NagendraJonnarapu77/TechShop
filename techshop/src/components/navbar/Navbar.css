@@ -1,0 +1,120 @@
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background-color: var(--navbar-bg, #fff);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar-container.dark {
+  background-color: #121212;
+  color: white;
+}
+
+.logo a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: inherit;
+}
+
+/* 🔍 Always visible search bar */
+.search-box.always-visible {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-box.always-visible input {
+  width: 300px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  margin-left: 8px;
+  transition: all 0.3s ease;
+}
+
+.search-box.always-visible .search-icon {
+  font-size: 20px;
+  color: gray;
+}
+
+/* Dropdown for search results */
+.search-dropdown {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 300px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+  list-style: none;
+  padding: 5px 0;
+}
+
+.search-dropdown li {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-dropdown li:hover {
+  background-color: #f0f0f0;
+}
+
+.search-thumb {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  margin-right: 10px;
+  border-radius: 6px;
+}
+
+.search-title {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.search-price {
+  font-size: 13px;
+  color: green;
+}
+
+.search-item.not-found {
+  text-align: center;
+  color: gray;
+  padding: 10px;
+}
+
+/* NAV ICONS */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.cart-icon {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
